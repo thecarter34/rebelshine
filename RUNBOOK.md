@@ -1,7 +1,14 @@
 ---
-slug: rebel_shine
+workflow: v1
+name: Rebel Shine
+type: prospect
 status: MOCKED
-last_touched: 2026-11-10
+next: 'Mockup built in site/; no pitch drafted - decide: pitch or drop'
+blocker: none
+last_touched: '2026-11-10'
+repo: /workspace/clients/rebel_shine
+deploy: —
+slug: rebel_shine
 ---
 
 # Rebel Shine — client record
